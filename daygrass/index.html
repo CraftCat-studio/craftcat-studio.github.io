@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DayGrass — Fill one square a day</title>
+<link rel="icon" href="icon.png">
+<style>
+:root { --paper:#fbfaf6; --ink:#1f1d1a; --ink2:#6b665e; --line:#e7e3da; --grass:#3f8f5a; --card:#fff; }
+@media (prefers-color-scheme: dark) {
+  :root { --paper:#151513; --ink:#f1efe9; --ink2:#a7a298; --line:#2c2a26; --grass:#6cc28a; --card:#1d1c19; }
+}
+* { box-sizing: border-box; }
+body { margin:0; background:var(--paper); color:var(--ink);
+  font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Hiragino Sans", "Segoe UI", sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 48px 24px 72px; }
+a { color: var(--grass); }
+h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 8px; letter-spacing: -0.01em; }
+h2 { font-size: 1.2rem; margin: 40px 0 8px; }
+p, li { color: var(--ink); }
+.muted { color: var(--ink2); }
+ul { padding-left: 1.2em; }
+table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: .95rem; }
+th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+th { color: var(--ink2); font-weight: 600; white-space: nowrap; }
+nav.langs { display:flex; gap: 14px; margin-bottom: 32px; font-size: .95rem; }
+nav.langs a[aria-current] { color: var(--ink); font-weight: 600; text-decoration: none; }
+.hero { display:flex; gap: 18px; align-items:center; margin-bottom: 24px; }
+.card.applist a { display:flex; gap:14px; align-items:center; }
+.applist img { width: 52px; height: 52px; border-radius: 12px; }
+.applist small { display:block; color: var(--ink2); }
+.hero img { width: 84px; height: 84px; border-radius: 19px; box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+.grass { display:grid; grid-template-columns: repeat(21, 1fr); gap: 4px; margin: 28px 0; }
+.grass span { aspect-ratio: 1; border-radius: 3px; background: var(--line); }
+.grass span.l1 { background:#cfe6c4 } .grass span.l2 { background:#97cc84 } .grass span.l3 { background:#5aa64f } .grass span.l4 { background:#2f7a3a }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 4px 20px; margin: 16px 0; }
+.card a { display:block; padding: 14px 0; border-bottom: 1px solid var(--line); text-decoration:none; }
+.card a:last-child { border-bottom: 0; }
+footer { margin-top: 56px; font-size: .85rem; color: var(--ink2); }
+</style>
+</head>
+<body><main>
+<p><a href="../">← CraftCat</a></p>
+<div class="hero"><img src="icon.png" alt=""><div><h1>DayGrass</h1>
+<p class="muted" style="margin:0">Fill one square a day.</p></div></div>
+<p>A simple habit tracker that grows your days into a lawn of green squares. No account, no sign-up. Your habits and notes stay on your iPhone.</p>
+<div class="grass" aria-hidden="true"><span class="l2"></span><span class="l1"></span><span class="l2"></span><span class="l3"></span><span class="l0"></span><span class="l0"></span><span class="l4"></span><span class="l3"></span><span class="l0"></span><span class="l2"></span><span class="l3"></span><span class="l0"></span><span class="l3"></span><span class="l1"></span><span class="l0"></span><span class="l0"></span><span class="l2"></span><span class="l2"></span><span class="l0"></span><span class="l1"></span><span class="l0"></span><span class="l3"></span><span class="l2"></span><span class="l0"></span><span class="l4"></span><span class="l3"></span><span class="l0"></span><span class="l1"></span><span class="l3"></span><span class="l3"></span><span class="l3"></span><span class="l0"></span><span class="l3"></span><span class="l3"></span><span class="l2"></span><span class="l0"></span><span class="l1"></span><span class="l0"></span><span class="l3"></span><span class="l4"></span><span class="l1"></span><span class="l2"></span><span class="l2"></span><span class="l1"></span><span class="l3"></span><span class="l0"></span><span class="l3"></span><span class="l2"></span><span class="l3"></span><span class="l4"></span><span class="l3"></span><span class="l1"></span><span class="l0"></span><span class="l3"></span><span class="l3"></span><span class="l3"></span><span class="l1"></span><span class="l2"></span><span class="l0"></span><span class="l3"></span><span class="l3"></span><span class="l0"></span><span class="l3"></span><span class="l0"></span><span class="l3"></span><span class="l1"></span><span class="l2"></span><span class="l3"></span><span class="l3"></span><span class="l2"></span><span class="l4"></span><span class="l2"></span><span class="l2"></span><span class="l3"></span><span class="l2"></span><span class="l2"></span><span class="l2"></span><span class="l1"></span><span class="l4"></span><span class="l1"></span><span class="l3"></span><span class="l4"></span><span class="l1"></span><span class="l0"></span><span class="l3"></span><span class="l2"></span><span class="l3"></span><span class="l2"></span><span class="l2"></span><span class="l3"></span><span class="l2"></span><span class="l2"></span><span class="l3"></span><span class="l0"></span><span class="l0"></span><span class="l3"></span><span class="l2"></span><span class="l1"></span><span class="l4"></span><span class="l2"></span><span class="l1"></span><span class="l2"></span><span class="l2"></span><span class="l0"></span><span class="l3"></span></div>
+<h2>Support</h2>
+<p>Questions, bug reports or ideas: <a href="mailto:craftcat.studio@gmail.com">craftcat.studio@gmail.com</a></p>
+<div class="card">
+  <a href="privacy/">Privacy Policy</a>
+  <a href="privacy/ko/">개인정보 처리방침</a>
+  <a href="privacy/ja/">プライバシーポリシー</a>
+  <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (Apple Standard EULA)</a>
+</div>
+
+<footer>© 2026 CraftCat · <a href="mailto:craftcat.studio@gmail.com">craftcat.studio@gmail.com</a></footer>
+</main></body>
+</html>
